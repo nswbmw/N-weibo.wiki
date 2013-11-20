@@ -32,7 +32,7 @@ Windows 下我们下载安装包安装即可，在 Mac 或 Linux 下我们需要
 
 打开浏览器访问 localhost:3000 ，显示如下：
 
-![](images/3-2-1-1.jpg)
+![](https://github.com/nswbmw/N-weibo/blob/master/public/1.1.jpg?raw=true)
 
 这说明我们的 Meteor 应用成功运行了。
 
