@@ -26,7 +26,7 @@ Windows 下我们下载安装包安装即可，在 Mac 或 Linux 下我们需要
     $ cd myapp
     $ meteor
 
-然后终端会显示：
+此时终端会显示：
 
     => Meteor server running on: http://localhost:3000/
 
@@ -69,40 +69,21 @@ Windows 下我们下载安装包安装即可，在 Mac 或 Linux 下我们需要
 
 Meteor 也有包的概念，虽然 Meteor 是基于 Node.js 的，但 Node.js 的包并不能直接在 Meteor 应用中使用。Meteor 自建了一套包的系统，考虑到在 1.0 版本之前 Meteor 的 API 有可能有较大变化，官方并没有给出包的具体制作方法，而只提供了一些常用的包。在一个 Meteor 应用目录下运行 `meteor list` 查看有哪些当前可用的包。
 
-    $ meteor list
+常用的包有：
 
     accounts-base          A user account system
-    accounts-facebook      Login service for Facebook accounts
-    accounts-github        Login service for Github accounts
-    accounts-google        Login service for Google accounts
-    accounts-meetup        Login service for Meetup accounts
     accounts-password      Password support for accounts.
-    accounts-twitter       Login service for Twitter accounts
-    accounts-ui            Simple templates to add login widgets to an app.
-    accounts-ui-unstyled   Unstyled version of login widgets
-    accounts-weibo         Login service for Sina Weibo accounts
-    amplify                API for Persistant Storage, PubSub and Request
-    appcache               enable the application cache in the browser
-    audit-argument-checks  Try to detect inadequate input sanitization
-    autopublish            Automatically publish the entire database to all clients
+    autopublish            Automatically publish the entire database to all 
     backbone               A minimalist client-side MVC framework
     bootstrap              Front-end framework from Twitter
-    code-prettify          Syntax highlighting of code, from Google
     coffeescript           Javascript dialect with fewer braces and semicolons
     d3                     Library for manipulating documents based on data.
-    ejson                  Extended and Extensable JSON library
     email                  Send email messages
-    force-ssl              Require this application to use secure transport (HTTPS)
     handlebars             Simple semantic templating language
-    htmljs                 Easy macros for generating DOM elements in Javascript
     http                   Make HTTP calls to remote servers
     insecure               Allow all database writes by default
     jquery                 Manipulate the DOM using CSS selectors
-    jquery-history         pushState module from the jQuery project
-    jquery-layout          Easily create arbitrary multicolumn layouts
-    jquery-waypoints       Execute a function when the user scrolls past an element
     less                   The dynamic stylesheet language.
-    madewith               Made With Meteor badge
     preserve-inputs        Automatically preserve all form fields with a unique id
     showdown               Markdown-to-HTML processor
     spiderable             Makes the application crawlable to web spiders.
